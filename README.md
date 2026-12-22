@@ -139,3 +139,10 @@ Feel free to fork this repository, explore the simulation, and suggest improveme
 ## 📜 License
 
 This project is open for educational and personal use. You may add an MIT License if you wish to permit reuse, modification, and redistribution under its terms.
+
+
+Created by: Pawan Kumar Thapaliya
+Project: DC Motor & Rotating Fan Simulator
+Copyright notice:
+
+© 2026 Pawan Kumar Thapaliya. All rights reserved.
